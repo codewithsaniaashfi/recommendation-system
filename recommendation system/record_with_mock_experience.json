@@ -1,0 +1,2557 @@
+[
+  {
+    "name": "Isabella Rodgers",
+    "email": "isabella.rodgers0@yahoo.com",
+    "phone": "8129860100",
+    "total_experience": 17,
+    "relevant_experience": 14,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2840325,
+    "skills": [
+      "GCP",
+      "TensorFlow",
+      "Docker",
+      "AWS",
+      "Java",
+      "Azure",
+      "Python",
+      "Django"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Jaipur",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "Emily Anderson",
+    "email": "emily.anderson1@hotmail.com",
+    "phone": "7377549421",
+    "total_experience": 12,
+    "relevant_experience": 7,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 825009,
+    "skills": [
+      "C#",
+      "REST APIs",
+      "Azure",
+      "Angular",
+      "Python",
+      "React"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Bengaluru",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Daniel Johnson",
+    "email": "daniel.johnson2@hotmail.com",
+    "phone": "9466918106",
+    "total_experience": 6,
+    "relevant_experience": 1,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 842279,
+    "skills": [
+      "PyTorch",
+      "C#",
+      "REST APIs",
+      "JavaScript",
+      "Java",
+      "C++",
+      "CSS"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Jaipur",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "Ava Martin",
+    "email": "ava.martin3@gmail.com",
+    "phone": "9961328764",
+    "total_experience": 12,
+    "relevant_experience": 10,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2555348,
+    "skills": [
+      "Java",
+      "C++",
+      "PyTorch",
+      "React",
+      "Angular",
+      "TensorFlow",
+      "SQL",
+      "JavaScript"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Pune"
+  },
+  {
+    "name": "Courtney Martin",
+    "email": "courtney.martin4@gmail.com",
+    "phone": "7365503609",
+    "total_experience": 20,
+    "relevant_experience": 4,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 321644,
+    "skills": [
+      "Django",
+      "Angular",
+      "HTML",
+      "Node.js",
+      "CSS"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Jaipur",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "Isabella Harris",
+    "email": "isabella.harris5@hotmail.com",
+    "phone": "7821809581",
+    "total_experience": 6,
+    "relevant_experience": 3,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2585708,
+    "skills": [
+      "CSS",
+      "C++",
+      "Azure",
+      "TensorFlow",
+      "Python",
+      "Docker",
+      "PyTorch"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "Ava White",
+    "email": "ava.white6@yahoo.com",
+    "phone": "9380407917",
+    "total_experience": 20,
+    "relevant_experience": 15,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1186617,
+    "skills": [
+      "Azure",
+      "Kubernetes",
+      "PyTorch",
+      "CSS",
+      "Java",
+      "Node.js"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Built an AI-powered chatbot for customer support",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Delhi",
+    "preferred_location": "Pune"
+  },
+  {
+    "name": "Michael Jackson",
+    "email": "michael.jackson7@hotmail.com",
+    "phone": "9478340029",
+    "total_experience": 3,
+    "relevant_experience": 2,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 2416655,
+    "skills": [
+      "REST APIs",
+      "C++",
+      "Python",
+      "Node.js",
+      "PyTorch",
+      "Azure",
+      "Django",
+      "Docker"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Lucknow",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Asif Jackson",
+    "email": "asif.jackson8@outlook.com",
+    "phone": "9794671379",
+    "total_experience": 19,
+    "relevant_experience": 12,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1479791,
+    "skills": [
+      "C#",
+      "React",
+      "Django",
+      "Angular",
+      "Java",
+      "C++"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Michael Harris",
+    "email": "michael.harris9@yahoo.com",
+    "phone": "9123738247",
+    "total_experience": 18,
+    "relevant_experience": 2,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2308922,
+    "skills": [
+      "JavaScript",
+      "Azure",
+      "TensorFlow",
+      "HTML",
+      "REST APIs",
+      "Docker"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Jaipur",
+    "preferred_location": "Pune"
+  },
+  {
+    "name": "Sophia Johnson",
+    "email": "sophia.johnson10@hotmail.com",
+    "phone": "7933665086",
+    "total_experience": 20,
+    "relevant_experience": 18,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 939199,
+    "skills": [
+      "C++",
+      "Kubernetes",
+      "HTML",
+      "Django",
+      "React",
+      "Angular",
+      "CSS"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Mumbai",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "William Thompson",
+    "email": "william.thompson11@hotmail.com",
+    "phone": "8814250801",
+    "total_experience": 20,
+    "relevant_experience": 10,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 1139680,
+    "skills": [
+      "SQL",
+      "Python",
+      "PyTorch",
+      "Azure",
+      "JavaScript"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Indore",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Asif Mohammed",
+    "email": "asif.mohammed12@outlook.com",
+    "phone": "9911692497",
+    "total_experience": 13,
+    "relevant_experience": 2,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 819049,
+    "skills": [
+      "Kubernetes",
+      "REST APIs",
+      "Node.js",
+      "React",
+      "SQL"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Emily Robinson",
+    "email": "emily.robinson13@outlook.com",
+    "phone": "9559965380",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 705640,
+    "skills": [
+      "React",
+      "Angular",
+      "SQL",
+      "CSS",
+      "JavaScript",
+      "GCP"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Noida",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Daniel Martinez",
+    "email": "daniel.martinez14@outlook.com",
+    "phone": "9850767733",
+    "total_experience": 17,
+    "relevant_experience": 14,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2947533,
+    "skills": [
+      "React",
+      "C#",
+      "Docker",
+      "Django",
+      "HTML",
+      "JavaScript",
+      "Azure"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Pune",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "James Akbar",
+    "email": "james.akbar15@gmail.com",
+    "phone": "9961996299",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "MCA",
+    "expected_ctc": 2219098,
+    "skills": [
+      "TensorFlow",
+      "Kubernetes",
+      "AWS",
+      "Java",
+      "Node.js",
+      "JavaScript",
+      "HTML"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Developed a full-stack web application using React and Node.js",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Noida",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Sophia Rodgers",
+    "email": "sophia.rodgers16@yahoo.com",
+    "phone": "7019048971",
+    "total_experience": 11,
+    "relevant_experience": 10,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 369901,
+    "skills": [
+      "Angular",
+      "Java",
+      "React",
+      "C#",
+      "Django",
+      "CSS",
+      "PyTorch"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Delhi",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Jane Mohammed",
+    "email": "jane.mohammed17@gmail.com",
+    "phone": "8479913149",
+    "total_experience": 9,
+    "relevant_experience": 6,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1640102,
+    "skills": [
+      "Azure",
+      "C++",
+      "PyTorch",
+      "Node.js",
+      "GCP"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Bengaluru",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Michael Taylor",
+    "email": "michael.taylor18@yahoo.com",
+    "phone": "7067164191",
+    "total_experience": 10,
+    "relevant_experience": 5,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 2344479,
+    "skills": [
+      "Node.js",
+      "Java",
+      "AWS",
+      "C++",
+      "Docker"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chennai",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "David Brown",
+    "email": "david.brown19@yahoo.com",
+    "phone": "9102525234",
+    "total_experience": 15,
+    "relevant_experience": 2,
+    "highest_education": "MCA",
+    "expected_ctc": 2992445,
+    "skills": [
+      "AWS",
+      "C#",
+      "Azure",
+      "Kubernetes",
+      "Docker",
+      "C++"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Indore",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Courtney Thompson",
+    "email": "courtney.thompson20@gmail.com",
+    "phone": "8363364211",
+    "total_experience": 19,
+    "relevant_experience": 7,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 583905,
+    "skills": [
+      "JavaScript",
+      "Docker",
+      "GCP",
+      "Java",
+      "Azure"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Delhi",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Ava Thomas",
+    "email": "ava.thomas21@outlook.com",
+    "phone": "9136500221",
+    "total_experience": 5,
+    "relevant_experience": 4,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 2607765,
+    "skills": [
+      "Kubernetes",
+      "JavaScript",
+      "C#",
+      "REST APIs",
+      "Angular",
+      "Java",
+      "HTML"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Jaipur",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Mohammed Chavez",
+    "email": "mohammed.chavez22@gmail.com",
+    "phone": "8446672866",
+    "total_experience": 9,
+    "relevant_experience": 1,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 600585,
+    "skills": [
+      "GCP",
+      "Python",
+      "Kubernetes",
+      "PyTorch",
+      "REST APIs",
+      "Docker",
+      "HTML"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Built an AI-powered chatbot for customer support",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Leslie Jackson",
+    "email": "leslie.jackson23@outlook.com",
+    "phone": "9061196984",
+    "total_experience": 13,
+    "relevant_experience": 11,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2364410,
+    "skills": [
+      "CSS",
+      "SQL",
+      "C#",
+      "Docker",
+      "HTML",
+      "Java",
+      "C++",
+      "Node.js"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Chennai",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Isabella Martinez",
+    "email": "isabella.martinez24@gmail.com",
+    "phone": "7099065618",
+    "total_experience": 4,
+    "relevant_experience": 4,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1578304,
+    "skills": [
+      "JavaScript",
+      "PyTorch",
+      "Node.js",
+      "Kubernetes",
+      "TensorFlow",
+      "C++",
+      "C#"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Indore",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Michael Garcia",
+    "email": "michael.garcia25@outlook.com",
+    "phone": "9383964023",
+    "total_experience": 3,
+    "relevant_experience": 1,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1361442,
+    "skills": [
+      "REST APIs",
+      "Java",
+      "React",
+      "GCP",
+      "Azure",
+      "C#",
+      "PyTorch",
+      "Node.js"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Indore",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "James Jackson",
+    "email": "james.jackson26@gmail.com",
+    "phone": "9929268548",
+    "total_experience": 17,
+    "relevant_experience": 17,
+    "highest_education": "MCA",
+    "expected_ctc": 1337968,
+    "skills": [
+      "C#",
+      "CSS",
+      "C++",
+      "Django",
+      "React",
+      "Azure",
+      "SQL"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Gurgaon",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Robert Brown",
+    "email": "robert.brown27@outlook.com",
+    "phone": "7246101101",
+    "total_experience": 10,
+    "relevant_experience": 5,
+    "highest_education": "MCA",
+    "expected_ctc": 406177,
+    "skills": [
+      "GCP",
+      "CSS",
+      "JavaScript",
+      "React",
+      "TensorFlow"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Developed a full-stack web application using React and Node.js",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Michael Johnson",
+    "email": "michael.johnson28@hotmail.com",
+    "phone": "9101648502",
+    "total_experience": 17,
+    "relevant_experience": 14,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 981269,
+    "skills": [
+      "Django",
+      "Azure",
+      "React",
+      "AWS",
+      "C++",
+      "GCP"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Gurgaon",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Olivia Chavez",
+    "email": "olivia.chavez29@yahoo.com",
+    "phone": "8570771975",
+    "total_experience": 13,
+    "relevant_experience": 10,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 2255546,
+    
+    "skills": [
+      "Angular",
+      "PyTorch",
+      "Azure",
+      "C++",
+      "HTML",
+      "CSS",
+      "Django",
+      "Docker"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Ahmedabad",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "Heather Smith",
+    "email": "heather.smith30@yahoo.com",
+    "phone": "7783185429",
+    "total_experience": 9,
+    "relevant_experience": 9,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1768185,
+    "skills": [
+      "Java",
+      "CSS",
+      "SQL",
+      "Node.js",
+      "Kubernetes",
+      "HTML"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Mumbai",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Sophia Chavez",
+    "email": "sophia.chavez31@yahoo.com",
+    "phone": "9823246447",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2625181,
+    "skills": [
+      "GCP",
+      "Angular",
+      "C#",
+      "Java",
+      "Docker",
+      "HTML",
+      "Django",
+      "REST APIs"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Courtney Mohammed",
+    "email": "courtney.mohammed32@hotmail.com",
+    "phone": "8210581642",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 2568858,
+    "skills": [
+      "JavaScript",
+      "SQL",
+      "Azure",
+      "C++",
+      "REST APIs",
+      "CSS",
+      "Django"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Mumbai",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "John Martin",
+    "email": "john.martin33@outlook.com",
+    "phone": "7700009934",
+    "total_experience": 17,
+    "relevant_experience": 13,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1077450,
+    "skills": [
+      "GCP",
+      "CSS",
+      "Python",
+      "C#",
+      "REST APIs"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Kolkata",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "William Johnson",
+    "email": "william.johnson34@gmail.com",
+    "phone": "7403422863",
+    "total_experience": 7,
+    "relevant_experience": 6,
+    "highest_education": "MCA",
+    "expected_ctc": 314895,
+    "skills": [
+      "C#",
+      "C++",
+      "Angular",
+      "Node.js",
+      "Java"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Michael Martin",
+    "email": "michael.martin35@outlook.com",
+    "phone": "9189211193",
+    "total_experience": 4,
+    "relevant_experience": 4,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 1142158,
+    "skills": [
+      "Azure",
+      "Django",
+      "Node.js",
+      "PyTorch",
+      "Angular",
+      "JavaScript"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Delhi",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Daniel Taylor",
+    "email": "daniel.taylor36@outlook.com",
+    "phone": "7352365517",
+    "total_experience": 20,
+    "relevant_experience": 14,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1885159,
+    "skills": [
+      "Azure",
+      "REST APIs",
+      "PyTorch",
+      "Java",
+      "Angular",
+      "SQL",
+      "TensorFlow",
+      "Node.js"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Cochin",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Mohammed Boyer",
+    "email": "mohammed.boyer37@gmail.com",
+    "phone": "9703018482",
+    "total_experience": 3,
+    "relevant_experience": 3,
+    "highest_education": "MCA",
+    "expected_ctc": 697460,
+    "skills": [
+      "Django",
+      "Kubernetes",
+      "SQL",
+      "Angular",
+      "CSS",
+      "GCP",
+      "React"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Gurgaon",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "James Garcia",
+    "email": "james.garcia38@yahoo.com",
+    "phone": "7637205394",
+    "total_experience": 14,
+    "relevant_experience": 13,
+    "highest_education": "MCA",
+    "expected_ctc": 763680,
+    "skills": [
+      "Python",
+      "CSS",
+      "HTML",
+      "PyTorch",
+      "Node.js",
+      "Java",
+      "Kubernetes"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Cochin",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "James Robinson",
+    "email": "james.robinson39@outlook.com",
+    "phone": "7181696498",
+    "total_experience": 18,
+    "relevant_experience": 6,
+    "highest_education": "MCA",
+    "expected_ctc": 1382768,
+    "skills": [
+      "TensorFlow",
+      "Node.js",
+      "SQL",
+      "Azure",
+      "C++"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Lucknow",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "David Martin",
+    "email": "david.martin40@outlook.com",
+    "phone": "9701381480",
+    "total_experience": 3,
+    "relevant_experience": 2,
+    "highest_education": "MCA",
+    "expected_ctc": 519137,
+    "skills": [
+      "CSS",
+      "JavaScript",
+      "HTML",
+      "AWS",
+      "C++",
+      "Angular",
+      "REST APIs"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Marie Martin",
+    "email": "marie.martin41@hotmail.com",
+    "phone": "8461512978",
+    "total_experience": 12,
+    "relevant_experience": 2,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2350089,
+    "skills": [
+      "React",
+      "CSS",
+      "Azure",
+      "GCP",
+      "Kubernetes",
+      "TensorFlow",
+      "SQL",
+      "JavaScript"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Cochin",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Emily Martinez",
+    "email": "emily.martinez42@yahoo.com",
+    "phone": "7859295600",
+    "total_experience": 19,
+    "relevant_experience": 13,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2910599,
+    "skills": [
+      "Docker",
+      "C#",
+      "HTML",
+      "Python",
+      "TensorFlow",
+      "React"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Delhi",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Michael Thompson",
+    "email": "michael.thompson43@outlook.com",
+    "phone": "7767765859",
+    "total_experience": 6,
+    "relevant_experience": 6,
+    "highest_education": "MCA",
+    "expected_ctc": 2401061,
+    "skills": [
+      "REST APIs",
+      "Java",
+      "Docker",
+      "Node.js",
+      "TensorFlow",
+      "Angular"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Chennai",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Olivia Taylor",
+    "email": "olivia.taylor44@hotmail.com",
+    "phone": "7893979790",
+    "total_experience": 12,
+    "relevant_experience": 8,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2221527,
+    "skills": [
+      "C#",
+      "JavaScript",
+      "GCP",
+      "Python",
+      "Node.js",
+      "React",
+      "TensorFlow"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Built an AI-powered chatbot for customer support",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Mumbai",
+    "preferred_location": "Pune"
+  },
+  {
+    "name": "Robert Rodgers",
+    "email": "robert.rodgers45@gmail.com",
+    "phone": "7822389796",
+    "total_experience": 14,
+    "relevant_experience": 11,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2859503,
+    "skills": [
+      "React",
+      "Docker",
+      "GCP",
+      "HTML",
+      "Java",
+      "Django"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Bengaluru",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "Caitlin Martinez",
+    "email": "caitlin.martinez46@gmail.com",
+    "phone": "7105924212",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1098112,
+    "skills": [
+      "AWS",
+      "C#",
+      "GCP",
+      "Kubernetes",
+      "CSS",
+      "JavaScript",
+      "React"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Built an AI-powered chatbot for customer support",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Olivia Boyer",
+    "email": "olivia.boyer47@gmail.com",
+    "phone": "9207991384",
+    "total_experience": 5,
+    "relevant_experience": 2,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 1762408,
+    "skills": [
+      "Docker",
+      "Python",
+      "HTML",
+      "Django",
+      "Angular",
+      "CSS"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Built an AI-powered chatbot for customer support",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Bengaluru",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Jane Harris",
+    "email": "jane.harris48@yahoo.com",
+    "phone": "8593578076",
+    "total_experience": 13,
+    "relevant_experience": 10,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2740378,
+    "skills": [
+      "JavaScript",
+      "SQL",
+      "TensorFlow",
+      "Java",
+      "C#",
+      "Docker",
+      "React"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Kolkata",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Sophia Brown",
+    "email": "sophia.brown49@yahoo.com",
+    "phone": "8926369201",
+    "total_experience": 8,
+    "relevant_experience": 7,
+    "highest_education": "MCA",
+    "expected_ctc": 2144410,
+    "skills": [
+      "Angular",
+      "Python",
+      "PyTorch",
+      "REST APIs",
+      "AWS",
+      "TensorFlow"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Mumbai",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Emily Akbar",
+    "email": "emily.akbar50@outlook.com",
+    "phone": "7875486346",
+    "total_experience": 13,
+    "relevant_experience": 4,
+    "highest_education": "MCA",
+    "expected_ctc": 352189,
+    "skills": [
+      "Python",
+      "Angular",
+      "React",
+      "SQL",
+      "AWS",
+      "GCP"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Ahmedabad",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Sophia Rodgers",
+    "email": "sophia.rodgers51@gmail.com",
+    "phone": "8087666874",
+    "total_experience": 17,
+    "relevant_experience": 13,
+    "highest_education": "MCA",
+    "expected_ctc": 1739393,
+    "skills": [
+      "Node.js",
+      "AWS",
+      "C#",
+      "Django",
+      "PyTorch",
+      "Kubernetes",
+      "C++",
+      "Docker"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Built an AI-powered chatbot for customer support",
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Lucknow",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "James Brown",
+    "email": "james.brown52@gmail.com",
+    "phone": "9137067778",
+    "total_experience": 16,
+    "relevant_experience": 7,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1706106,
+    "skills": [
+      "React",
+      "PyTorch",
+      "Angular",
+      "C++",
+      "TensorFlow",
+      "Kubernetes",
+      "C#"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Ahmedabad",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "David Akbar",
+    "email": "david.akbar53@gmail.com",
+    "phone": "7523646462",
+    "total_experience": 3,
+    "relevant_experience": 2,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1812295,
+    "skills": [
+      "Docker",
+      "CSS",
+      "Node.js",
+      "Kubernetes",
+      "C#"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Asif Rodgers",
+    "email": "asif.rodgers54@yahoo.com",
+    "phone": "8071906229",
+    "total_experience": 10,
+    "relevant_experience": 5,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 354081,
+    "skills": [
+      "AWS",
+      "SQL",
+      "Azure",
+      "CSS",
+      "REST APIs"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Cochin",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "Emily Martin",
+    "email": "emily.martin55@outlook.com",
+    "phone": "9323486522",
+    "total_experience": 17,
+    "relevant_experience": 7,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1591951,
+    "skills": [
+      "TensorFlow",
+      "Kubernetes",
+      "Python",
+      "React",
+      "GCP"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Jaipur",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "Marie Martinez",
+    "email": "marie.martinez56@outlook.com",
+    "phone": "9866612064",
+    "total_experience": 17,
+    "relevant_experience": 15,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 760991,
+    "skills": [
+      "TensorFlow",
+      "C#",
+      "Node.js",
+      "Azure",
+      "AWS",
+      "JavaScript",
+      "React"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Ahmedabad",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Heather Martin",
+    "email": "heather.martin57@hotmail.com",
+    "phone": "9579769233",
+    "total_experience": 3,
+    "relevant_experience": 1,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2586611,
+    "skills": [
+      "Docker",
+      "Azure",
+      "C#",
+      "PyTorch",
+      "JavaScript",
+      "C++",
+      "TensorFlow"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Delhi",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Olivia Chavez",
+    "email": "olivia.chavez58@hotmail.com",
+    "phone": "8565477936",
+    "total_experience": 8,
+    "relevant_experience": 5,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 956462,
+    "skills": [
+      "GCP",
+      "Azure",
+      "REST APIs",
+      "PyTorch",
+      "Docker",
+      "CSS"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Lucknow",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Robert Thomas",
+    "email": "robert.thomas59@outlook.com",
+    "phone": "7239608303",
+    "total_experience": 20,
+    "relevant_experience": 13,
+    "highest_education": "MCA",
+    "expected_ctc": 2523855,
+    "skills": [
+      "HTML",
+      "C#",
+      "Django",
+      "Node.js",
+      "GCP",
+      "CSS",
+      "Azure"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Bengaluru",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Isabella Chavez",
+    "email": "isabella.chavez60@yahoo.com",
+    "phone": "8497191943",
+    "total_experience": 3,
+    "relevant_experience": 3,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 2093263,
+    "skills": [
+      "HTML",
+      "AWS",
+      "JavaScript",
+      "SQL",
+      "Azure",
+      "GCP",
+      "REST APIs"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Jaipur",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Robert Taylor",
+    "email": "robert.taylor61@hotmail.com",
+    "phone": "7809846984",
+    "total_experience": 9,
+    "relevant_experience": 5,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1095386,
+    "skills": [
+      "TensorFlow",
+      "Java",
+      "Django",
+      "HTML",
+      "React",
+      "AWS"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Noida",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "David Thompson",
+    "email": "david.thompson62@gmail.com",
+    "phone": "8508676270",
+    "total_experience": 6,
+    "relevant_experience": 2,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1905902,
+    "skills": [
+      "React",
+      "Docker",
+      "GCP",
+      "HTML",
+      "Angular",
+      "REST APIs",
+      "Node.js",
+      "Azure"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chennai",
+    "preferred_location": "Pune"
+  },
+  {
+    "name": "Daniel Boyer",
+    "email": "daniel.boyer63@yahoo.com",
+    "phone": "9257290260",
+    "total_experience": 17,
+    "relevant_experience": 4,
+    "highest_education": "MCA",
+    "expected_ctc": 2823189,
+    "skills": [
+      "PyTorch",
+      "C#",
+      "Java",
+      "Docker",
+      "CSS",
+      "Node.js"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Noida",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Isabella Rodgers",
+    "email": "isabella.rodgers64@yahoo.com",
+    "phone": "8744417904",
+    "total_experience": 10,
+    "relevant_experience": 7,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 300118,
+    "skills": [
+      "Docker",
+      "PyTorch",
+      "CSS",
+      "Python",
+      "Azure",
+      "Java",
+      "Angular",
+      "SQL"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "John Smith",
+    "email": "john.smith65@yahoo.com",
+    "phone": "7759523965",
+    "total_experience": 2,
+    "relevant_experience": 2,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1554612,
+    "skills": [
+      "Python",
+      "C#",
+      "React",
+      "Kubernetes",
+      "Java",
+      "Node.js"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Chennai",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Isabella Garcia",
+    "email": "isabella.garcia66@gmail.com",
+    "phone": "7448061129",
+    "total_experience": 10,
+    "relevant_experience": 5,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 312884,
+    "skills": [
+      "Django",
+      "Python",
+      "C#",
+      "HTML",
+      "Angular",
+      "Java",
+      "SQL",
+      "REST APIs"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Chennai",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Emily Rodgers",
+    "email": "emily.rodgers67@gmail.com",
+    "phone": "8306280023",
+    "total_experience": 15,
+    "relevant_experience": 9,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 2787529,
+    "skills": [
+      "Kubernetes",
+      "REST APIs",
+      "Angular",
+      "GCP",
+      "C#",
+      "Azure"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Built an AI-powered chatbot for customer support",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Mumbai",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "John Taylor",
+    "email": "john.taylor68@gmail.com",
+    "phone": "7931755723",
+    "total_experience": 7,
+    "relevant_experience": 3,
+    "highest_education": "MCA",
+    "expected_ctc": 2122088,
+    "skills": [
+      "Azure",
+      "TensorFlow",
+      "Java",
+      "REST APIs",
+      "Django"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Developed a full-stack web application using React and Node.js",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Lucknow",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "James Robinson",
+    "email": "james.robinson69@yahoo.com",
+    "phone": "9050474809",
+    "total_experience": 13,
+    "relevant_experience": 10,
+    "highest_education": "MCA",
+    "expected_ctc": 1573445,
+    "skills": [
+      "JavaScript",
+      "Docker",
+      "PyTorch",
+      "Azure",
+      "HTML",
+      "Angular",
+      "Java",
+      "CSS"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Delhi",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Caitlin Sandoval",
+    "email": "caitlin.sandoval70@outlook.com",
+    "phone": "8972740324",
+    "total_experience": 18,
+    "relevant_experience": 13,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 535145,
+    "skills": [
+      "SQL",
+      "C++",
+      "GCP",
+      "C#",
+      "JavaScript",
+      "CSS",
+      "TensorFlow",
+      "Angular"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Kolkata",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "Sophia Sandoval",
+    "email": "sophia.sandoval71@hotmail.com",
+    "phone": "7527706208",
+    "total_experience": 18,
+    "relevant_experience": 16,
+    "highest_education": "MCA",
+    "expected_ctc": 2970710,
+    "skills": [
+      "C++",
+      "SQL",
+      "React",
+      "Docker",
+      "Django",
+      "TensorFlow",
+      "Node.js",
+      "Python"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Ahmedabad",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Asif Thompson",
+    "email": "asif.thompson72@gmail.com",
+    "phone": "7584319416",
+    "total_experience": 10,
+    "relevant_experience": 5,
+    "highest_education": "MCA",
+    "expected_ctc": 1377946,
+    "skills": [
+      "JavaScript",
+      "Kubernetes",
+      "Azure",
+      "Angular",
+      "REST APIs",
+      "Django",
+      "Node.js",
+      "CSS"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Mohammed Chavez",
+    "email": "mohammed.chavez73@gmail.com",
+    "phone": "8044365466",
+    "total_experience": 13,
+    "relevant_experience": 10,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1983059,
+    "skills": [
+      "HTML",
+      "React",
+      "PyTorch",
+      "Kubernetes",
+      "Node.js"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Jane Anderson",
+    "email": "jane.anderson74@outlook.com",
+    "phone": "9749164999",
+    "total_experience": 6,
+    "relevant_experience": 3,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2848324,
+    "skills": [
+      "Angular",
+      "React",
+      "AWS",
+      "Docker",
+      "CSS",
+      "SQL",
+      "C#",
+      "JavaScript"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Jaipur",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Leslie Sandoval",
+    "email": "leslie.sandoval75@gmail.com",
+    "phone": "7126668741",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "MCA",
+    "expected_ctc": 516590,
+    "skills": [
+      "SQL",
+      "Node.js",
+      "React",
+      "Python",
+      "Kubernetes",
+      "C#",
+      "PyTorch"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Kolkata",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Leslie Mohammed",
+    "email": "leslie.mohammed76@yahoo.com",
+    "phone": "7220209530",
+    "total_experience": 12,
+    "relevant_experience": 10,
+    "highest_education": "MCA",
+    "expected_ctc": 2250165,
+    "skills": [
+      "CSS",
+      "C++",
+      "Python",
+      "SQL",
+      "PyTorch"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Developed a full-stack web application using React and Node.js",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Chennai",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "John White",
+    "email": "john.white77@yahoo.com",
+    "phone": "7868919171",
+    "total_experience": 13,
+    "relevant_experience": 8,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1731886,
+    "skills": [
+      "Angular",
+      "PyTorch",
+      "Java",
+      "SQL",
+      "HTML",
+      "Kubernetes",
+      "CSS"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Developed a full-stack web application using React and Node.js",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Jaipur",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Olivia Rodgers",
+    "email": "olivia.rodgers78@outlook.com",
+    "phone": "8925007428",
+    "total_experience": 3,
+    "relevant_experience": 1,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 2538521,
+    "skills": [
+      "Java",
+      "HTML",
+      "Docker",
+      "Azure",
+      "Django",
+      "PyTorch",
+      "C++"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Gurgaon",
+    "preferred_location": "Delhi"
+  },
+  {
+    "name": "David Harris",
+    "email": "david.harris79@gmail.com",
+    "phone": "7147665526",
+    "total_experience": 16,
+    "relevant_experience": 4,
+    "highest_education": "MCA",
+    "expected_ctc": 1900354,
+    "skills": [
+      "SQL",
+      "Java",
+      "Kubernetes",
+      "Azure",
+      "Python"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Lucknow",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Courtney Sandoval",
+    "email": "courtney.sandoval80@hotmail.com",
+    "phone": "7515785378",
+    "total_experience": 18,
+    "relevant_experience": 17,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2714140,
+    "skills": [
+      "AWS",
+      "Django",
+      "Node.js",
+      "Angular",
+      "JavaScript"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Jaipur",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Courtney Martin",
+    "email": "courtney.martin81@gmail.com",
+    "phone": "7431773455",
+    "total_experience": 3,
+    "relevant_experience": 2,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1377508,
+    "skills": [
+      "Python",
+      "React",
+      "Docker",
+      "Java",
+      "Azure",
+      "CSS",
+      "HTML",
+      "GCP"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Daniel Sandoval",
+    "email": "daniel.sandoval82@gmail.com",
+    "phone": "7827692440",
+    "total_experience": 7,
+    "relevant_experience": 3,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1098640,
+    "skills": [
+      "AWS",
+      "PyTorch",
+      "Docker",
+      "Node.js",
+      "GCP",
+      "HTML"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Kolkata",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Olivia Garcia",
+    "email": "olivia.garcia83@hotmail.com",
+    "phone": "9516406075",
+    "total_experience": 12,
+    "relevant_experience": 8,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1728833,
+    "skills": [
+      "AWS",
+      "REST APIs",
+      "CSS",
+      "SQL",
+      "C#",
+      "Node.js"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Cochin",
+    "preferred_location": "Kolkata"
+  },
+  {
+    "name": "Asif Boyer",
+    "email": "asif.boyer84@gmail.com",
+    "phone": "9548330590",
+    "total_experience": 1,
+    "relevant_experience": 1,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 761325,
+    "skills": [
+      "Azure",
+      "Kubernetes",
+      "SQL",
+      "CSS",
+      "Node.js",
+      "HTML",
+      "React",
+      "Angular"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Asif Chavez",
+    "email": "asif.chavez85@outlook.com",
+    "phone": "7876595187",
+    "total_experience": 14,
+    "relevant_experience": 8,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 1500490,
+    "skills": [
+      "HTML",
+      "Node.js",
+      "Kubernetes",
+      "REST APIs",
+      "Angular",
+      "C++",
+      "SQL",
+      "PyTorch"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Indore",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Courtney Thompson",
+    "email": "courtney.thompson86@yahoo.com",
+    "phone": "7409051485",
+    "total_experience": 3,
+    "relevant_experience": 3,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 852076,
+    "skills": [
+      "Java",
+      "Django",
+      "Docker",
+      "Azure",
+      "TensorFlow",
+      "C++"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Indore",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Heather Akbar",
+    "email": "heather.akbar87@outlook.com",
+    "phone": "9476482985",
+    "total_experience": 11,
+    "relevant_experience": 10,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 858090,
+    "skills": [
+      "REST APIs",
+      "Django",
+      "Node.js",
+      "SQL",
+      "Azure",
+      "AWS",
+      "Java"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Pune",
+    "preferred_location": "Ahmedabad"
+  },
+  {
+    "name": "Robert Jackson",
+    "email": "robert.jackson88@outlook.com",
+    "phone": "9812362875",
+    "total_experience": 16,
+    "relevant_experience": 6,
+    "highest_education": "MCA",
+    "expected_ctc": 1726074,
+    "skills": [
+      "CSS",
+      "Python",
+      "HTML",
+      "Java",
+      "PyTorch",
+      "AWS",
+      "REST APIs"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Jaipur",
+    "preferred_location": "Bengaluru"
+  },
+  {
+    "name": "Sophia Akbar",
+    "email": "sophia.akbar89@gmail.com",
+    "phone": "7381920195",
+    "total_experience": 12,
+    "relevant_experience": 7,
+    "highest_education": "MCA",
+    "expected_ctc": 2096701,
+    "skills": [
+      "REST APIs",
+      "TensorFlow",
+      "Docker",
+      "GCP",
+      "JavaScript",
+      "SQL",
+      "Azure",
+      "Node.js"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Chennai",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "Olivia Brown",
+    "email": "olivia.brown90@hotmail.com",
+    "phone": "8892230410",
+    "total_experience": 6,
+    "relevant_experience": 2,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1347738,
+    "skills": [
+      "HTML",
+      "React",
+      "SQL",
+      "Docker",
+      "REST APIs",
+      "Kubernetes",
+      "C#",
+      "Java"
+    ],
+    "projects": [
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Bengaluru",
+    "preferred_location": "Hyderabad"
+  },
+  {
+    "name": "Robert Sandoval",
+    "email": "robert.sandoval91@hotmail.com",
+    "phone": "8208477194",
+    "total_experience": 18,
+    "relevant_experience": 2,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1561601,
+    "skills": [
+      "Django",
+      "Docker",
+      "Java",
+      "SQL",
+      "React",
+      "Node.js",
+      "REST APIs"
+    ],
+    "projects": [
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Developed a full-stack web application using React and Node.js"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Cochin",
+    "preferred_location": "Mumbai"
+  },
+  {
+    "name": "Mohammed Anderson",
+    "email": "mohammed.anderson92@hotmail.com",
+    "phone": "7719181652",
+    "total_experience": 2,
+    "relevant_experience": 2,
+    "highest_education": "MCA",
+    "expected_ctc": 2601212,
+    "skills": [
+      "React",
+      "Node.js",
+      "Django",
+      "JavaScript",
+      "SQL",
+      "REST APIs",
+      "Python"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Noida",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "David Mohammed",
+    "email": "david.mohammed93@yahoo.com",
+    "phone": "8141538980",
+    "total_experience": 10,
+    "relevant_experience": 6,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2435707,
+    "skills": [
+      "Kubernetes",
+      "JavaScript",
+      "GCP",
+      "REST APIs",
+      "Python",
+      "Angular"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Created an automated ETL pipeline using Python and AWS Lambda",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Cochin",
+    "preferred_location": "Pune"
+  },
+  {
+    "name": "Robert Garcia",
+    "email": "robert.garcia94@yahoo.com",
+    "phone": "7093337653",
+    "total_experience": 6,
+    "relevant_experience": 5,
+    "highest_education": "M.Tech in AI",
+    "expected_ctc": 1599440,
+    "skills": [
+      "REST APIs",
+      "JavaScript",
+      "TensorFlow",
+      "Docker",
+      "React",
+      "SQL",
+      "C#"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Chandigarh",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Emily Smith",
+    "email": "emily.smith95@yahoo.com",
+    "phone": "8843351339",
+    "total_experience": 14,
+    "relevant_experience": 8,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 352786,
+    "skills": [
+      "Docker",
+      "React",
+      "Python",
+      "TensorFlow",
+      "HTML"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Noida",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Daniel Rodgers",
+    "email": "daniel.rodgers96@hotmail.com",
+    "phone": "7037757703",
+    "total_experience": 17,
+    "relevant_experience": 10,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 1637484,
+    "skills": [
+      "GCP",
+      "React",
+      "Azure",
+      "Python",
+      "REST APIs",
+      "Node.js",
+      "Kubernetes"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Implemented a machine learning model to predict customer churn with 92% accuracy"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Marie White",
+    "email": "marie.white97@gmail.com",
+    "phone": "7162380825",
+    "total_experience": 11,
+    "relevant_experience": 4,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 2289222,
+    "skills": [
+      "SQL",
+      "AWS",
+      "Django",
+      "Kubernetes",
+      "Docker",
+      "HTML"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Mumbai",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Leslie Thomas",
+    "email": "leslie.thomas98@gmail.com",
+    "phone": "7239393879",
+    "total_experience": 19,
+    "relevant_experience": 7,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 909563,
+    "skills": [
+      "Django",
+      "CSS",
+      "HTML",
+      "REST APIs",
+      "Azure"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Strong background in data science and machine learning.",
+    "current_location": "Pune",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Emily Thomas",
+    "email": "emily.thomas99@hotmail.com",
+    "phone": "8362231695",
+    "total_experience": 15,
+    "relevant_experience": 5,
+    "highest_education": "MBA in Information Systems",
+    "expected_ctc": 1408624,
+    "skills": [
+      "CSS",
+      "REST APIs",
+      "C#",
+      "C++",
+      "Angular",
+      "Azure",
+      "SQL"
+    ],
+    "projects": [
+      "Built an AI-powered chatbot for customer support",
+      "Optimized SQL queries reducing database latency by 40%"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Noida",
+    "preferred_location": "Kolkata"
+  }
+]

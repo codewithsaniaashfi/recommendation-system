@@ -1,0 +1,127 @@
+[
+  {
+    "name": "Emily Martinez",
+    "email": "emily.martinez42@yahoo.com",
+    "phone": "7859295600",
+    "total_experience": 19,
+    "relevant_experience": 13,
+    "highest_education": "B.Tech in Computer Science",
+    "expected_ctc": 2910599,
+    "skills": [
+      "Docker",
+      "C#",
+      "HTML",
+      "Python",
+      "TensorFlow",
+      "React"
+    ],
+    "projects": [
+      "Implemented a machine learning model to predict customer churn with 92% accuracy",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Delhi",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Emily Smith",
+    "email": "emily.smith95@yahoo.com",
+    "phone": "8843351339",
+    "total_experience": 14,
+    "relevant_experience": 8,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 352786,
+    "skills": [
+      "Docker",
+      "React",
+      "Python",
+      "TensorFlow",
+      "HTML"
+    ],
+    "projects": [
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture"
+    ],
+    "professional_summary": "Focused on delivering clean, maintainable, and efficient code.",
+    "current_location": "Noida",
+    "preferred_location": "Gurgaon"
+  },
+  {
+    "name": "Mohammed Anderson",
+    "email": "mohammed.anderson92@hotmail.com",
+    "phone": "7719181652",
+    "total_experience": 2,
+    "relevant_experience": 2,
+    "highest_education": "MCA",
+    "expected_ctc": 2601212,
+    "skills": [
+      "React",
+      "Node.js",
+      "Django",
+      "JavaScript",
+      "SQL",
+      "REST APIs",
+      "Python"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Built an AI-powered chatbot for customer support"
+    ],
+    "professional_summary": "Passionate software engineer with experience in building scalable applications.",
+    "current_location": "Noida",
+    "preferred_location": "Chennai"
+  },
+  {
+    "name": "Michael Jackson",
+    "email": "michael.jackson7@hotmail.com",
+    "phone": "9478340029",
+    "total_experience": 3,
+    "relevant_experience": 2,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 2416655,
+    "skills": [
+      "REST APIs",
+      "C++",
+      "Python",
+      "Node.js",
+      "PyTorch",
+      "Azure",
+      "Django",
+      "Docker"
+    ],
+    "projects": [
+      "Optimized SQL queries reducing database latency by 40%",
+      "Integrated CI/CD pipelines using Jenkins and GitHub Actions"
+    ],
+    "professional_summary": "Driven by solving complex problems through innovative solutions.",
+    "current_location": "Lucknow",
+    "preferred_location": "Noida"
+  },
+  {
+    "name": "Mohammed Chavez",
+    "email": "mohammed.chavez22@gmail.com",
+    "phone": "8446672866",
+    "total_experience": 9,
+    "relevant_experience": 1,
+    "highest_education": "B.Sc in IT",
+    "expected_ctc": 600585,
+    "skills": [
+      "GCP",
+      "Python",
+      "Kubernetes",
+      "PyTorch",
+      "REST APIs",
+      "Docker",
+      "HTML"
+    ],
+    "projects": [
+      "Developed a full-stack web application using React and Node.js",
+      "Built an AI-powered chatbot for customer support",
+      "Designed and deployed a scalable Kubernetes-based microservices architecture",
+      "Created an automated ETL pipeline using Python and AWS Lambda"
+    ],
+    "professional_summary": "Expertise in backend development and cloud technologies.",
+    "current_location": "Hyderabad",
+    "preferred_location": "Noida"
+  }
+]
